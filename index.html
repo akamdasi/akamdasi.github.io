@@ -122,6 +122,11 @@ canvas#sparks{position:absolute;inset:0;width:100%;height:100%;pointer-events:no
 /* about */
 .about-grid{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:64px}
 .mission{margin-top:30px;padding:28px;border-radius:24px;background:linear-gradient(135deg,rgba(227,194,122,.14),rgba(227,194,122,.03));border:1px solid var(--line2)}
+.teach{display:flex;gap:14px;align-items:flex-start;margin-top:16px;padding:20px 22px;border-radius:22px;background:var(--panel);border:1px solid var(--line);text-decoration:none;color:var(--muted);font-size:15px;transition:border-color .3s,transform .3s}.teach:hover{border-color:var(--line2);transform:translateY(-3px)}.teach b{color:var(--ink)}.teach .ic{width:44px;height:44px;border-radius:13px;display:grid;place-items:center;background:rgba(227,194,122,.12);color:var(--gold);flex:none}.teach .go{display:block;margin-top:6px;color:var(--gold);font-weight:600;font-size:14px}
+.card.wide{grid-column:1/-1}
+.ai-intro{color:var(--muted);max-width:760px;margin:0 0 18px}
+.more-grid.ai-grid{grid-template-columns:repeat(2,minmax(0,1fr))}@media (max-width:760px){.more-grid.ai-grid{grid-template-columns:1fr}}
+.ai-num{margin-top:18px;font-family:var(--serif);font-size:42px;line-height:1;color:var(--gold)}.ai-num small{display:block;line-height:1.4;font-family:var(--sans);font-size:13px;color:var(--dim);margin-top:6px}
 .mission h3{margin:0 0 12px;font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--gold)}
 .mission p{margin:0;font-family:var(--serif);font-size:30px;line-height:1.18}
 .bio p{color:var(--muted);font-size:17.5px;margin:0 0 18px}
@@ -191,7 +196,7 @@ canvas#sparks{position:absolute;inset:0;width:100%;height:100%;pointer-events:no
 .stage .metric b{white-space:nowrap;font-family:var(--serif);font-weight:400;font-size:26px;color:var(--gold)}
 /* work */
 .hint{display:flex;align-items:center;gap:8px;color:var(--gold);font-size:14px;font-weight:600;margin:34px 0 14px}
-.work-tabs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-bottom:24px}
+.work-tabs{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px;margin-bottom:24px}
 .work-tabs [role=tab]{position:relative;display:grid;grid-template-columns:44px 1fr;align-items:center;gap:12px;min-height:84px;padding:14px 16px;text-align:left;border-radius:20px;border:1px solid var(--line);background:var(--panel);transition:transform .3s,border-color .3s,background .3s,box-shadow .3s}
 .work-tabs [role=tab]:hover{transform:translateY(-3px);border-color:var(--line2);box-shadow:0 18px 40px -20px rgba(227,194,122,.35)}
 .work-tabs .wi{width:44px;height:44px;border-radius:13px;display:grid;place-items:center;background:rgba(227,194,122,.1);color:var(--gold);transition:background .3s,color .3s}
@@ -200,8 +205,8 @@ canvas#sparks{position:absolute;inset:0;width:100%;height:100%;pointer-events:no
 .work-tabs .demo-b{font-size:10px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;background:var(--gold);color:var(--bg);border-radius:999px;padding:1px 7px;margin-left:6px;vertical-align:2px}
 .work-tabs [role=tab][aria-selected=true]{background:linear-gradient(135deg,rgba(227,194,122,.18),rgba(19,28,48,1) 75%);border-color:var(--gold)}
 .work-tabs [role=tab][aria-selected=true] .wi{background:var(--gold);color:var(--bg)}
-@media (max-width:1060px){.work-tabs{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media (max-width:480px){.work-tabs{grid-template-columns:1fr}}
+@media (max-width:1200px){.work-tabs{grid-template-columns:repeat(2,minmax(0,1fr))}.work-tabs [role=tab]:last-child{grid-column:1/-1}}
+@media (max-width:480px){.work-tabs{grid-template-columns:1fr}.work-tabs [role=tab]:last-child{grid-column:auto}}
 .work-panels{min-height:520px}
 .feature{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:34px;align-items:center;padding:32px;border-radius:28px;background:var(--panel);border:1px solid var(--line)}
 .chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:14px}
@@ -335,7 +340,7 @@ footer.site .fn{font-family:var(--serif);font-style:italic;font-size:24px;color:
    <div>
     <span class="kicker reveal"><span class="dot"></span>Azure DevOps Engineer · CVS Health</span>
     <h1 class="reveal d1">I help teams ship faster on Azure&nbsp;with <span class="typed"><span id="typed">security built in.</span><span class="cursor" aria-hidden="true"></span></span></h1>
-    <p class="lede reveal d2">8+ years automating secure application delivery and Azure infrastructure in regulated healthcare and financial services.</p>
+    <p class="lede reveal d2">15+ years in IT, the last 8+ automating secure application delivery and Azure infrastructure in regulated healthcare and financial services.</p>
     <div class="btns reveal d3">
      <a class="btn btn-gold" href="#work">See my work <span class="arr" aria-hidden="true">→</span></a>
      <a class="btn btn-ghost" href="https://www.linkedin.com/in/dasiakam" target="_blank" rel="noopener">Connect on LinkedIn <span aria-hidden="true">↗</span></a>
@@ -367,15 +372,16 @@ footer.site .fn{font-family:var(--serif);font-style:italic;font-size:24px;color:
    <p class="eyebrow">About me</p>
    <h2 class="h2">Meet <em>Akam.</em></h2>
    <div class="bio">
-    <p>I help engineering teams <b>ship faster on Azure while building security into the release process</b>. I've spent 8+ years in Azure DevOps, Infrastructure as Code and application delivery across healthcare and financial services, at CVS Health, Accenture and Citi.</p>
-    <p>I also build AI agent applications that support deployment and troubleshooting. They read pipeline and deployment logs, surface likely root causes and suggest fixes, <b>with human approval before any change.</b></p>
+    <p>I help engineering teams <b>ship faster on Azure while building security into the release process</b>. I've spent 15+ years in IT, starting in 2006 with networks and Microsoft systems in Cameroon and India, and the last 8+ in Azure DevOps, Infrastructure as Code and application delivery at CVS Health, Accenture and Citi.</p>
+    <p>I also build AI agent applications that support deployment and troubleshooting. They read pipeline and deployment logs, surface likely root causes and suggest fixes, <b>with human approval before any change.</b> On my own platform I run 22 agentic AI systems, including a ComplianceOS and an AuditOS, built the same way.</p>
    </div>
    <div class="mission"><h3>My mission</h3><p>Make the safe path the easy path, and speed follows.</p></div>
+   <a class="teach" href="https://primesecacademy.com" target="_blank" rel="noopener"><span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 10 12 5 2 10l10 5 10-5Z"/><path d="M6 12v5c3 2 9 2 12 0v-5"/></svg></span><span><b>I also teach.</b> Founder and principal instructor at PrimeSec Academy, part-time. I teach the Cloud and AI Platform Security Engineering program, plus cloud engineering, cloud security and cybersecurity. <span class="go">primesecacademy.com ↗</span></span></a>
   </div>
   <div class="reveal d1">
    <div class="tablist" role="tablist" aria-label="About details">
     <button role="tab" id="t-exp" aria-selected="true" aria-controls="p-exp">Expertise</button>
-    <button role="tab" id="t-job" aria-selected="false" aria-controls="p-job" tabindex="-1">Experience <span class="cnt">3</span></button>
+    <button role="tab" id="t-job" aria-selected="false" aria-controls="p-job" tabindex="-1">Experience <span class="cnt">5</span></button>
     <button role="tab" id="t-cert" aria-selected="false" aria-controls="p-cert" tabindex="-1">Certifications <span class="cnt">8</span></button>
     <button role="tab" id="t-edu" aria-selected="false" aria-controls="p-edu" tabindex="-1">Education <span class="cnt">1</span></button>
    </div>
@@ -385,16 +391,21 @@ footer.site .fn{font-family:var(--serif);font-style:italic;font-size:24px;color:
      <div class="card"><h4>Infrastructure as Code</h4><p>Every environment built from code, not by hand.</p><div class="tags"><span class="tag">Terraform</span><span class="tag">ARM templates</span><span class="tag">Bicep</span><span class="tag">Ansible</span></div></div>
      <div class="card"><h4>DevSecOps and governance</h4><p>Security as a pipeline gate, not a meeting.</p><div class="tags"><span class="tag">Azure Policy</span><span class="tag">Defender for Cloud</span><span class="tag">Key Vault</span><span class="tag">RBAC</span><span class="tag">SonarQube</span></div></div>
      <div class="card"><h4>Containers and observability</h4><p>Reliable AKS workloads you can see into.</p><div class="tags"><span class="tag">AKS</span><span class="tag">Docker</span><span class="tag">Helm</span><span class="tag">Azure Monitor</span><span class="tag">Grafana</span></div></div>
+     <div class="card wide"><h4>AI-assisted delivery</h4><p>Agents that read logs, review code and gather evidence, with a human approving every change.</p><div class="tags"><span class="tag">AI agents</span><span class="tag">MCP</span><span class="tag">Claude Code</span><span class="tag">OpenAI API</span><span class="tag">n8n</span><span class="tag">Prometheus</span><span class="tag">Human approval gates</span></div></div>
     </div>
    </div>
    <div class="tabpanel" role="tabpanel" id="p-job" aria-labelledby="t-job" hidden>
     <div class="timeline">
      <div class="job current"><details open><summary><span class="co">CVS Health</span><span class="dates">Feb 2024 – Present</span><span class="role">Azure DevOps Engineer · Contract · Remote</span><span class="tog"><span class="lbl">Hide details</span> <svg class="chev" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></span></summary>
       <ul><li>Reduced deployment time by over 80% by automating policy-compliant Azure pipelines across multiple teams.</li><li>Built and managed 40+ Azure DevOps YAML CI/CD pipelines, reducing pipeline failures by about 25%.</li><li>Modernized infrastructure and release workflows for six development teams; moved releases from monthly to weekly and cut deployment errors by 25%.</li><li>Resolved 150+ monthly build and deployment failures, reducing mean time to recovery by 35%.</li><li>Provisioned infrastructure with Terraform and ARM templates across 12 environments, cutting setup from two days to two hours.</li><li>Operated four AKS clusters supporting 20 services, maintaining 99.98% uptime.</li><li>Integrated Azure Policy and Defender for Cloud across 12 environments, reducing critical compliance findings by 35%.</li><li>Secured credentials with Key Vault and RBAC, reducing access-related deployment failures by 30%.</li></ul></details></div>
+     <div class="job current"><details><summary><span class="co">PrimeSec Academy</span><span class="dates">Part-time · Current</span><span class="role">Founder and Principal Instructor</span><span class="tog"><span class="lbl">Show details</span> <svg class="chev" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></span></summary>
+      <ul><li>Founded the academy and lead its curriculum. Teach the Cloud and AI Platform Security Engineering program, a 22-week live cohort.</li><li>Also teach cloud engineering, cloud security and cybersecurity.</li><li>Hands-on format: labs, portfolio projects and live classes. <a href="https://primesecacademy.com" target="_blank" rel="noopener" style="color:var(--gold)">primesecacademy.com ↗</a></li></ul></details></div>
      <div class="job"><details><summary><span class="co">Accenture</span><span class="dates">Mar 2020 – Jan 2024</span><span class="role">DevOps Engineer/Cloud · Contract · Remote</span><span class="tog"><span class="lbl">Show details</span> <svg class="chev" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></span></summary>
       <ul><li>Built CI/CD pipelines with Jenkins, GitLab CI/CD and Azure DevOps, reducing deployment failures by 30%.</li><li>Automated provisioning with Terraform and Ansible across 25 applications for 10 teams, cutting provisioning time by 70%.</li><li>Integrated SonarQube and SAST into CI, catching 60 high-severity vulnerabilities before release.</li><li>Led IaC adoption across 10 teams, standardizing 30 environments and reducing configuration drift by 40%.</li><li>Ran Docker and Kubernetes microservices across 18 services at 99.95% uptime.</li><li>Optimized autoscaling, tagging policies and reserved instances, reducing monthly cloud spend by 25%.</li></ul></details></div>
      <div class="job"><details><summary><span class="co">Citi</span><span class="dates">Aug 2018 – Feb 2020</span><span class="role">DevOps Engineer/Azure Cloud Architect · Contract · Remote</span><span class="tog"><span class="lbl">Show details</span> <svg class="chev" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></span></summary>
       <ul><li>Managed release workflows in Azure Pipelines and GitHub Actions for 20 critical services, moving releases from monthly to weekly.</li><li>Migrated the 20 services from on-premises to Azure across six sites at 99.98% uptime, reducing operating costs by 30%.</li><li>Implemented governance with Azure Policy, Blueprints and Management Groups across 15 subscriptions, cutting high-severity findings by 40%.</li><li>Ran 12 architecture and security reviews, remediating 30 high-priority risks and identifying $150K in annual savings.</li></ul></details></div>
+     <div class="job"><details><summary><span class="co">Earlier career</span><span class="dates">2006 – 2018</span><span class="role">IT and network engineering · Cameroon and India</span><span class="tog"><span class="lbl">Show details</span> <svg class="chev" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></span></summary>
+      <ul><li>Started in IT in 2006 with professional training in computer maintenance and Cisco networking, followed by a year in IT support.</li><li>Training in India (2009 – 2011): network and systems engineering, Microsoft enterprise administration, and cybersecurity with ethical hacking and countermeasures.</li><li>Cisco: CCNA certified (since expired), plus CCNP and CCIE-level training.</li><li>Returned to Cameroon to deliver private IT contracts: networks, Microsoft server environments and security for businesses.</li></ul></details></div>
     </div>
    </div>
    <div class="tabpanel" role="tabpanel" id="p-cert" aria-labelledby="t-cert" hidden>
@@ -449,6 +460,7 @@ footer.site .fn{font-family:var(--serif);font-style:italic;font-size:24px;color:
    <button role="tab" id="w2" aria-selected="false" aria-controls="wp2" tabindex="-1"><span class="wi"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="7" width="16" height="12" rx="3"/><path d="M12 7V4M9 13h.01M15 13h.01M9 17h6"/></svg></span><span><span class="wl">Troubleshooting agent<span class="demo-b">Demo</span></span><span class="ws">Try the live simulation</span></span></button>
    <button role="tab" id="w3" aria-selected="false" aria-controls="wp3" tabindex="-1"><span class="wi"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 18a5 5 0 0 1-.5-9.98A6 6 0 0 1 18 9a4.5 4.5 0 0 1-.5 9H7Z"/><path d="M12 12v6M9.5 14.5 12 12l2.5 2.5"/></svg></span><span><span class="wl">Citi Azure migration</span><span class="ws">20 services · 99.98% uptime</span></span></button>
    <button role="tab" id="w4" aria-selected="false" aria-controls="wp4" tabindex="-1"><span class="wi"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg></span><span><span class="wl">More work</span><span class="ws">Builds and writing</span></span></button>
+   <button role="tab" id="w5" aria-selected="false" aria-controls="wp5" tabindex="-1"><span class="wi"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M5.6 18.4l2.1-2.1M16.3 7.7l2.1-2.1"/><circle cx="12" cy="12" r="3.5"/></svg></span><span><span class="wl">AI engineering</span><span class="ws">22 agent systems · own platform</span></span></button>
   </div>
   <div class="work-panels">
    <div class="tabpanel" role="tabpanel" id="wp1" aria-labelledby="w1">
@@ -509,6 +521,15 @@ footer.site .fn{font-family:var(--serif);font-style:italic;font-size:24px;color:
      <a class="more" href="https://medium.com/@akamdasi/monthly-releases-to-weekly-the-pipelines-were-not-the-hard-part-8c6bd4ee1201" target="_blank" rel="noopener"><img src="assets/article-cover.jpg" width="1600" height="905" alt="Article cover: Monthly releases to weekly"><div class="in"><span class="lab">Writing · Medium</span><h4>Monthly releases to weekly ↗</h4><p>Four decisions that made an Azure DevOps platform in healthcare faster and safer at the same time.</p></div></a>
      <div class="more"><div class="in"><span class="lab">Project</span><h4>Azure cost and billing automation</h4><p>Automated Azure spend tracking with Cost Management, budgets and alerts, and resource tagging for chargeback, producing recurring cost reports and rightsizing recommendations.</p></div></div>
      <div class="more"><div class="in"><span class="lab">Accenture</span><h4>Security checks before release</h4><p>Added SonarQube and SAST to CI pipelines across four environments, catching 60 high-severity vulnerabilities before release, and cut monthly cloud spend by 25%.</p></div></div>
+    </div>
+   </div>
+   <div class="tabpanel" role="tabpanel" id="wp5" aria-labelledby="w5" hidden>
+    <p class="ai-intro">Built and run on my own self-hosted platform for Kivoo Technologies Group, AI-assisted with human approval gates at every step that matters. Every number below links to its write-up.</p>
+    <div class="more-grid ai-grid">
+     <a class="more" href="https://github.com/akamdasi/AI-Engineering-Portfolio/tree/main/03-agentic-ai-systems" target="_blank" rel="noopener"><div class="in"><span class="lab">Agentic AI · Own platform</span><h4>22 agent systems, about 160 agents ↗</h4><p>Domain "OS" teams of specialist agents, including ComplianceOS, AuditOS, SecurityOS and ForensicOS. Each agent has declared memory, least-privilege tools and a human approval gate.</p><div class="ai-num">22<small>systems</small></div></div></a>
+     <a class="more" href="https://github.com/akamdasi/AI-Engineering-Portfolio/tree/main/04-ai-security" target="_blank" rel="noopener"><div class="in"><span class="lab">AI security · AuditOS</span><h4>An AI-code guardrail that blocks in CI ↗</h4><p>15 agents for threat modelling, AI-code review and supply-chain checks. Scored against Semgrep's labelled vulnerability corpus, a test set I don't control.</p><div class="ai-num">61.9%<small>detection · 6.5% false positives</small></div></div></a>
+     <a class="more" href="https://github.com/akamdasi/AI-Engineering-Portfolio/tree/main/08-grc-ai-compliance" target="_blank" rel="noopener"><div class="in"><span class="lab">GRC · ComplianceOS</span><h4>Compliance as agent workflows ↗</h4><p>Control mapping, evidence collection and gap analysis with read-only access. Run against my own estate for an honest SOC 2 readiness score and a remediation plan.</p><div class="ai-num">Read-only<small>by design: it can assess, never change</small></div></div></a>
+     <a class="more" href="https://github.com/akamdasi/AI-Engineering-Portfolio/tree/main/02-devsecops-pipeline" target="_blank" rel="noopener"><div class="in"><span class="lab">DevSecOps and monitoring</span><h4>Pipelines and monitoring, AI-assisted ↗</h4><p>21+ repos behind required CI checks, build-once promote-by-digest, GitOps deploys. Prometheus, Grafana and Loki, plus a SIEM triaging about 6,500 alerts a day down to the 1% that matter.</p><div class="ai-num">44<small>alert rules · 45 targets</small></div></div></a>
     </div>
    </div>
   </div>
