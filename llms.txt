@@ -11,7 +11,7 @@
 - Security: Microsoft Sentinel, Defender for Cloud, Microsoft Purview, Conditional Access, Privileged Identity Management (PIM) and Azure Policy for security monitoring, vulnerability management and identity controls at Comcast and Accenture.
 - AI engineering: builds AI agent systems with human approval gates, including an AI-code security guardrail that blocks in CI (61.9% detection, 6.5% false positives on Semgrep's labelled vulnerability corpus) and agentic compliance and audit workflows.
 - Certifications: Microsoft Azure DevOps Engineer Expert (AZ-400), Azure Solutions Architect Expert (AZ-305), Azure Security Engineer (AZ-500), Azure Network Engineer (AZ-700), Azure Administrator (AZ-104), HashiCorp Certified: Terraform Associate, Certified Kubernetes Administrator (CKA), CompTIA Security+, Network+ and A+, LPI Linux Essentials, ITIL 4 Foundation, Professional Scrum Master I (PSM I).
-- Education: Bachelor of Engineering, Network Engineering, University of Buea, Cameroon (2011 to 2015), GPA 3.8.
+- Education: Bachelor of Engineering, Network Engineering, University of Buea, Cameroon (2011 to 2015), GPA 3.8. Earlier training: Computer Systems Networking and Telecommunications, ZOOM Technologies, India (2009 to 2011, Grade A), with coursework in Microsoft network and server administration, CCNA, CCNP Routing and Switching, and ethical hacking; Computer Maintenance and Networking Technician, Paul's Computer Institute, Bamenda, Cameroon (2006 to 2008).
 - Teaching: Founder and Principal Instructor (part-time), PrimeSec Academy.
 - Earlier career (2006 to 2018): IT and network engineering in Cameroon and India.
 
