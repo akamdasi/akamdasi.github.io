@@ -202,6 +202,24 @@
     },
     {
      "@type": "EducationalOccupationalCredential",
+     "name": "CompTIA A+",
+     "credentialCategory": "certification",
+     "recognizedBy": {
+      "@type": "Organization",
+      "name": "CompTIA"
+     }
+    },
+    {
+     "@type": "EducationalOccupationalCredential",
+     "name": "LPI Linux Essentials",
+     "credentialCategory": "certification",
+     "recognizedBy": {
+      "@type": "Organization",
+      "name": "Linux Professional Institute"
+     }
+    },
+    {
+     "@type": "EducationalOccupationalCredential",
      "name": "ITIL 4 Foundation",
      "credentialCategory": "certification",
      "recognizedBy": {
@@ -612,14 +630,14 @@ footer.site .fn{font-family:var(--serif);font-style:italic;font-size:24px;color:
    <div class="tablist" role="tablist" aria-label="About details">
     <button role="tab" id="t-exp" aria-selected="true" aria-controls="p-exp">Expertise</button>
     <button role="tab" id="t-job" aria-selected="false" aria-controls="p-job" tabindex="-1">Experience <span class="cnt">5</span></button>
-    <button role="tab" id="t-cert" aria-selected="false" aria-controls="p-cert" tabindex="-1">Certifications <span class="cnt">11</span></button>
+    <button role="tab" id="t-cert" aria-selected="false" aria-controls="p-cert" tabindex="-1">Certifications <span class="cnt">12</span></button>
     <button role="tab" id="t-edu" aria-selected="false" aria-controls="p-edu" tabindex="-1">Education <span class="cnt">1</span></button>
    </div>
    <div class="tabpanel" role="tabpanel" id="p-exp" aria-labelledby="t-exp">
     <div class="exp-grid">
      <div class="card"><h4>CI/CD and release automation</h4><p>Pipelines that move releases from monthly to weekly.</p><div class="tags"><span class="tag">Azure Pipelines (YAML)</span><span class="tag">GitHub Actions</span><span class="tag">Jenkins</span><span class="tag">GitLab CI/CD</span></div></div>
      <div class="card"><h4>Infrastructure as Code</h4><p>Every environment built from code, not by hand.</p><div class="tags"><span class="tag">Terraform</span><span class="tag">ARM templates</span><span class="tag">Bicep</span><span class="tag">Ansible</span></div></div>
-     <div class="card"><h4>DevSecOps and cloud security</h4><p>Security as a pipeline gate, not a meeting.</p><div class="tags"><span class="tag">Azure Policy</span><span class="tag">Defender for Cloud</span><span class="tag">Key Vault</span><span class="tag">RBAC</span><span class="tag">SonarQube</span><span class="tag">Sentinel</span><span class="tag">Purview</span><span class="tag">Conditional Access</span><span class="tag">PIM</span></div></div>
+     <div class="card"><h4>DevSecOps and cloud security</h4><p>Security as a pipeline gate, not a meeting.</p><div class="tags"><span class="tag">Azure Policy</span><span class="tag">Defender for Cloud</span><span class="tag">Key Vault</span><span class="tag">RBAC</span><span class="tag">SonarQube</span><span class="tag">Sentinel</span><span class="tag">Purview</span><span class="tag">Conditional Access</span><span class="tag">PIM</span><span class="tag">Incident response</span><span class="tag">SSO</span><span class="tag">AWS IAM</span><span class="tag">GCP IAM</span></div></div>
      <div class="card"><h4>Containers and observability</h4><p>Reliable AKS workloads you can see into.</p><div class="tags"><span class="tag">AKS</span><span class="tag">Docker</span><span class="tag">Helm</span><span class="tag">Azure Monitor</span><span class="tag">Grafana</span></div></div>
      <div class="card wide"><h4>AI-assisted delivery</h4><p>Agents that read logs, review code and gather evidence, with a human approving every change.</p><div class="tags"><span class="tag">AI agents</span><span class="tag">MCP</span><span class="tag">Claude Code</span><span class="tag">OpenAI API</span><span class="tag">n8n</span><span class="tag">Prometheus</span><span class="tag">Human approval gates</span></div></div>
     </div>
@@ -627,7 +645,7 @@ footer.site .fn{font-family:var(--serif);font-style:italic;font-size:24px;color:
    <div class="tabpanel" role="tabpanel" id="p-job" aria-labelledby="t-job" hidden>
     <div class="timeline">
      <div class="job current"><details open><summary><span class="co">Comcast</span><span class="dates">Feb 2024 – Present</span><span class="role">Azure DevOps Engineer · Contract · Remote</span><span class="tog"><span class="lbl">Hide details</span> <svg class="chev" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></span></summary>
-      <ul><li>Reduced deployment time by over 80% by automating policy-compliant Azure pipelines across multiple teams.</li><li>Built and managed 40+ Azure DevOps YAML CI/CD pipelines, reducing pipeline failures by about 25%.</li><li>Modernized infrastructure and release workflows for six development teams; moved releases from monthly to weekly and cut deployment errors by 25%.</li><li>Resolved 150+ monthly build and deployment failures, reducing mean time to recovery by 35%.</li><li>Provisioned infrastructure with Terraform and ARM templates across 12 environments, cutting setup from two days to two hours.</li><li>Operated four AKS clusters supporting 20 services, maintaining 99.98% uptime.</li><li>Integrated Azure Policy and Defender for Cloud across 12 environments, reducing critical compliance findings by 35%.</li><li>Secured credentials with Key Vault and RBAC, reducing access-related deployment failures by 30%.</li><li>Monitored Azure security with Microsoft Sentinel, Defender for Cloud and Microsoft Purview, running vulnerability assessments and driving remediation of findings.</li><li>Set up Conditional Access policies and Privileged Identity Management (PIM) for just-in-time administrator access, alongside Azure Policy guardrails.</li></ul></details></div>
+      <ul><li>Reduced deployment time by over 80% by automating policy-compliant Azure pipelines across multiple teams.</li><li>Built and managed 40+ Azure DevOps YAML CI/CD pipelines, reducing pipeline failures by about 25%.</li><li>Modernized infrastructure and release workflows for six development teams; moved releases from monthly to weekly and cut deployment errors by 25%.</li><li>Resolved 150+ monthly build and deployment failures, reducing mean time to recovery by 35%.</li><li>Provisioned infrastructure with Terraform and ARM templates across 12 environments, cutting setup from two days to two hours.</li><li>Operated four AKS clusters supporting 20 services, maintaining 99.98% uptime.</li><li>Integrated Azure Policy and Defender for Cloud across 12 environments, reducing critical compliance findings by 35%.</li><li>Secured credentials with Key Vault and RBAC, reducing access-related deployment failures by 30%.</li><li>Monitored Azure security with Microsoft Sentinel, Defender for Cloud and Microsoft Purview, running vulnerability assessments and driving remediation of findings.</li><li>Set up Conditional Access policies and Privileged Identity Management (PIM) for just-in-time administrator access, alongside Azure Policy guardrails.</li><li>Investigate security alerts in Microsoft Sentinel and Defender for Cloud and track vulnerability fixes with system owners.</li></ul></details></div>
      <div class="job current"><details><summary><span class="co">PrimeSec Academy</span><span class="dates">Part-time · Current</span><span class="role">Founder and Principal Instructor</span><span class="tog"><span class="lbl">Show details</span> <svg class="chev" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></span></summary>
       <ul><li>Founded the academy and lead its curriculum. Teach the Cloud and AI Platform Security Engineering program, a 22-week live cohort.</li><li>Also teach cloud engineering, cloud security and cybersecurity.</li><li>Hands-on format: labs, portfolio projects and live classes. <a href="https://primesecacademy.com" target="_blank" rel="noopener" style="color:var(--gold)">primesecacademy.com ↗</a></li></ul></details></div>
      <div class="job"><details><summary><span class="co">Accenture</span><span class="dates">Mar 2020 – Jan 2024</span><span class="role">DevOps/Cloud Engineer · Contract · Remote</span><span class="tog"><span class="lbl">Show details</span> <svg class="chev" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></span></summary>
@@ -640,15 +658,17 @@ footer.site .fn{font-family:var(--serif);font-style:italic;font-size:24px;color:
    </div>
    <div class="tabpanel" role="tabpanel" id="p-cert" aria-labelledby="t-cert" hidden>
     <div class="filters" role="group" aria-label="Filter certifications">
-     <button aria-pressed="true" data-f="all">All (10)</button><button aria-pressed="false" data-f="expert">Microsoft Expert (2)</button><button aria-pressed="false" data-f="assoc">Microsoft Associate (3)</button><button aria-pressed="false" data-f="other">Security and IT (3)</button><button aria-pressed="false" data-f="cloud">Cloud native (2)</button>
+     <button aria-pressed="true" data-f="all">All (12)</button><button aria-pressed="false" data-f="expert">Microsoft Expert (2)</button><button aria-pressed="false" data-f="assoc">Microsoft Associate (3)</button><button aria-pressed="false" data-f="other">Security and IT (5)</button><button aria-pressed="false" data-f="cloud">Cloud native (2)</button>
     </div>
-    <p class="showing" aria-live="polite">Showing 10</p>
+    <p class="showing" aria-live="polite">Showing 12</p>
     <div class="cert-grid">
      <div class="cert star" data-c="expert"><span class="cat">Microsoft Expert</span><h4>Azure DevOps Engineer Expert (AZ-400)</h4><p>Microsoft · Earned Nov 2026</p></div>
      <div class="cert" data-c="expert"><span class="cat">Microsoft Expert</span><h4>Azure Solutions Architect Expert (AZ-305)</h4><p>Microsoft · Earned Mar 2026</p></div>
      <div class="cert" data-c="assoc"><span class="cat">Microsoft Associate</span><h4>Azure Network Engineer Associate (AZ-700)</h4><p>Microsoft · Earned Feb 2026</p></div>
      <div class="cert" data-c="other"><span class="cat">Security and IT</span><h4>CompTIA Security+ ce</h4><p>CompTIA · Active Feb 2026</p></div>
      <div class="cert" data-c="other"><span class="cat">Security and IT</span><h4>CompTIA Network+ ce</h4><p>CompTIA · Active Jan 2026</p></div>
+     <div class="cert" data-c="other"><span class="cat">Security and IT</span><h4>CompTIA A+</h4><p>CompTIA</p></div>
+     <div class="cert" data-c="other"><span class="cat">Security and IT</span><h4>LPI Linux Essentials</h4><p>Linux Professional Institute</p></div>
      <div class="cert" data-c="assoc"><span class="cat">Microsoft Associate</span><h4>Azure Security Engineer Associate (AZ-500)</h4><p>Microsoft · Earned Jan 2026</p></div>
      <div class="cert" data-c="other"><span class="cat">Security and IT</span><h4>ITIL 4 Foundation</h4><p>PeopleCert · Issued Apr 2025</p><p>Certificate GR671766374AD</p></div>
      <div class="cert" data-c="assoc"><span class="cat">Microsoft Associate</span><h4>Azure Administrator Associate (AZ-104)</h4><p>Microsoft · Earned Apr 2025</p></div>
@@ -824,7 +844,7 @@ footer.site .fn{font-family:var(--serif);font-style:italic;font-size:24px;color:
   <div class="r-job">CVS Health · DevOps Engineer/Azure Cloud Architect <span>Aug 2018 – Feb 2020</span></div>
   <ul><li>Migrated 50+ workloads, including 20 critical services, to Azure at 99.98% uptime, cutting operating costs by 30%.</li><li>Governance across 15 subscriptions, reducing high-severity findings by 40%.</li><li>Identified $150K in annual Azure savings.</li></ul>
   <div class="r-cols">
-   <div><h3>Certifications</h3><ul><li>Azure DevOps Engineer Expert (AZ-400)</li><li>Azure Solutions Architect Expert (AZ-305)</li><li>Azure Security Engineer Associate (AZ-500)</li><li>Azure Network Engineer Associate (AZ-700)</li><li>Azure Administrator Associate (AZ-104)</li><li>HashiCorp Certified: Terraform Associate</li><li>Certified Kubernetes Administrator (CKA)</li><li>CompTIA Security+, Network+</li><li>ITIL 4 Foundation</li><li>Professional Scrum Master I (PSM I)</li></ul></div>
+   <div><h3>Certifications</h3><ul><li>Azure DevOps Engineer Expert (AZ-400)</li><li>Azure Solutions Architect Expert (AZ-305)</li><li>Azure Security Engineer Associate (AZ-500)</li><li>Azure Network Engineer Associate (AZ-700)</li><li>Azure Administrator Associate (AZ-104)</li><li>HashiCorp Certified: Terraform Associate</li><li>Certified Kubernetes Administrator (CKA)</li><li>CompTIA Security+, Network+, A+</li><li>LPI Linux Essentials</li><li>ITIL 4 Foundation</li><li>Professional Scrum Master I (PSM I)</li></ul></div>
    <div><h3>Education</h3><p>B.Eng. Network Engineering<br>University of Buea, Cameroon · 2011 – 2015 · GPA 3.8</p><h3>Projects</h3><p>AI Agents for Deployment &amp; Troubleshooting<br>Azure Cost &amp; Billing Automation<br>Enterprise Azure Cloud Migration</p></div>
   </div>
   <div class="r-actions"><a class="solid" href="resume.pdf" download="Akam_Dasi_Resume.pdf">Download PDF</a><a href="https://www.linkedin.com/in/dasiakam" target="_blank" rel="noopener">Full profile on LinkedIn ↗</a><button data-copy>Copy email</button></div>
